@@ -25,7 +25,7 @@ namespace EscuelaAPI.Controllers
     [HttpPost]
         public async Task<ActionResult<Usuarios>> CreateUsuario(Usuarios usuario)
         {
-             if(!await _db.Usuarios.AnyAsync(c => c.Id == usuario.Id))
+             if(await _db.Usuarios.AnyAsync(c => c.Usuario == usuario.Usuario))
                 return BadRequest ("El usuario ya existe");
             _db.Usuarios.Add(usuario);
             await _db.SaveChangesAsync();

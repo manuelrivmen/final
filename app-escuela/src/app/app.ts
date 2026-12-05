@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { AlumnosPage } from './Alumnos/alumnos-page/alumnos-page';
+import { UsuariosPage } from './Usuarios/usuarios-page/usuarios-page';
 //import { RouterOutlet } from '@angular/router';
 
 @Component({
-  imports: [AlumnosPage],
+  imports: [AlumnosPage, UsuariosPage],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
